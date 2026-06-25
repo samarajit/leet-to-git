@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Leet-to-Git Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header neo-border">
+    <div class="header-title">
+      <span class="icon">&lt;/&gt;</span> Leet-to-Git
+    </div>
+    <button id="toggle-settings" class="icon-btn neo-border neo-shadow" title="Settings">⚙️</button>
+  </div>
+  
+  <div id="settings-section">
+    <div class="form-group">
+      <label for="pat">GitHub PAT (Personal Access Token):</label>
+      <input type="password" id="pat" class="neo-input" placeholder="ghp_xxxxxxxxxxxx" />
+      <small>Needs 'repo' scope</small>
+    </div>
+    <div class="form-group">
+      <label for="repo">Repository Name:</label>
+      <input type="text" id="repo" class="neo-input" placeholder="username/repository" />
+    </div>
+    <div class="form-group">
+      <label for="lang-select">Select Language:</label>
+      <select id="lang-select" class="neo-input">
+        <option value="cpp">C++ (.cpp)</option>
+        <option value="python">Python (.py)</option>
+        <option value="java">Java (.java)</option>
+        <option value="c">C (.c)</option>
+        <option value="javascript">JavaScript (.js)</option>
+        <option value="typescript">TypeScript (.ts)</option>
+        <option value="csharp">C# (.cs)</option>
+        <option value="golang">Go (.go)</option>
+        <option value="rust">Rust (.rs)</option>
+        <option value="php">PHP (.php)</option>
+        <option value="ruby">Ruby (.rb)</option>
+        <option value="swift">Swift (.swift)</option>
+      </select>
+    </div>
+    <button id="save" class="neo-btn bg-yellow neo-border neo-shadow">Save Configurations</button>
+    <hr class="neo-hr">
+  </div>
+
+  <div class="main-action">
+    <button id="manual-push" class="neo-btn bg-blue neo-border neo-shadow push-btn">Push Current Solution</button>
+  </div>
+
+  <div id="status" class="neo-status hidden"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
